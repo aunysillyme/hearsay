@@ -1,0 +1,11 @@
+# SAY IT (hearsay)
+
+> SAY IT: multiplayer telephone and rumor chain-of-custody game. Pass a message from memory and see who exaggerated, dropped, or invented each line.
+
+Live app: https://aunysillyme.github.io/hearsay/
+
+## Overview
+
+- [README](https://github.com/aunysillyme/hearsay/blob/main/README.md): Gameplay, local setup, Camp AI origin, and common questions.
+- [Frontend source](https://github.com/aunysillyme/hearsay/blob/main/index.html): Single-file browser game frontend.
+- [More projects by Auny](https://aunysillyme.dev): Open-source AI tools and web apps by AunySillyMe.
