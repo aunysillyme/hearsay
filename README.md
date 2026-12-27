@@ -1,6 +1,6 @@
 # SAY IT
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme-dev/hearsay/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme-dev/hearsay)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme/hearsay/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme/hearsay)
 
 **A rumor's chain of custody.** Pass a message down the line. Everyone gets one look at what reached them, then retells it from memory. At the end every version is laid out, every change is tagged exaggerated, dropped or invented, and each one is pinned to the person who made it.
 
@@ -32,3 +32,21 @@ Made in a 30-minute live build window for **[Camp AI](https://campai.space)**, S
 Camp AI is run by Cortex Research Group: a theme drops, everyone builds against the clock, then everyone rates everyone. It is the reason this exists, and the 30 minutes is the point.
 
 Shout out to Mansa for running it: [@NFTmansa](https://x.com/NFTmansa) on X, [NFTcolumn](https://github.com/NFTcolumn) on GitHub. The platform itself is open source under MIT: [cortexresearch/camp-ai-platform](https://github.com/cortexresearch/camp-ai-platform).
+
+## Common questions
+
+### What is SAY IT (hearsay)?
+
+SAY IT is a live multiplayer browser telephone game that tracks a rumor's chain of custody. Each player gets one look at the message, retells it from memory, and the final reveal tags every change as exaggerated, dropped, or invented and attributes it to who changed it.
+
+### Do players need to install an app to join?
+
+No. Create a room at [aunysillyme.github.io/hearsay](https://aunysillyme.github.io/hearsay/) and share the link so friends can play from any phone or desktop browser.
+
+### How does the chain-of-custody diff work?
+
+After the last player retells the message, the app compares each link in the chain against the previous version and highlights exactly where details mutated or disappeared.
+
+### How is SAY IT hosted?
+
+It runs as a single-file HTML/JS frontend on GitHub Pages with a Cloudflare Worker handling rooms and scoring.
